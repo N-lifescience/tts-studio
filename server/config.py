@@ -15,7 +15,7 @@ SETTINGS_FILE = ROOT / "studio-settings.json"  # 이 컴퓨터만의 설정 (저
 
 
 def _local_export_dir():
-    """studio-settings.json 의 "export_dir" (예: "~/Library/Mobile Documents/com~apple~CloudDocs/AI 공유함/TTS")."""
+    """studio-settings.json 의 "export_dir" (예: "~/Library/Mobile Documents/com~apple~CloudDocs/AI 공유함/2. 외부활동/5. 크리에이터/엔의 생명과학/TTS")."""
     try:
         v = json.loads(SETTINGS_FILE.read_text(encoding="utf-8")).get("export_dir")
     except (OSError, ValueError, AttributeError):
